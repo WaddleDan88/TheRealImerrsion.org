@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; frame-src https://www.google.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>The Real Immersion | Care Map</title>
+    <link rel="canonical" href="https://therealimmersion.com/care-map.html">
+    <link rel="stylesheet" href="care-map.css">
+    <link rel="stylesheet" href="glow-theme.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="topbar">
+      <a class="brand" href="immersion-hub.html">The Real Immersion</a>
+      <nav aria-label="Page links">
+        <a href="immersion-hub.html">Immersion Hub</a>
+        <a href="experience-routes.html">Use Routes</a>
+        <a href="plant-atlas.html">Plant Atlas</a>
+        <a href="aroma-library.html">Aroma Library</a>
+        <a href="patient-pass.html">Patient Pass</a>
+        <a href="federal-shift.html">Federal Shift</a>
+        <a href="cannabis-chronicle.html">Culture Clash</a>
+        <a href="security-center.html">Security</a>
+        <a aria-current="page" href="care-map.html">Care Map</a>
+      </nav>
+      <div class="account">
+        <span id="account-email"></span>
+        <button type="button" id="logout-button">Log out</button>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero">
+        <p class="eyebrow">Local resources</p>
+        <h1>Find Doctors and Dispensaries Near You</h1>
+        <p>
+          Use a typed city, state, ZIP code, or optional browser location. The
+          site opens Google Maps searches in a new tab.
+        </p>
+      </section>
+
+      <section class="finder-panel">
+        <div>
+          <p class="eyebrow">Google Maps finder</p>
+          <h2>Choose your area</h2>
+          <p>Location access is optional. Typed areas work just as well.</p>
+        </div>
+        <form id="location-form" class="location-form">
+          <label for="area-input">City, state, or ZIP code</label>
+          <input id="area-input" type="text" placeholder="Example: Detroit, MI">
+          <div class="button-row">
+            <button type="button" id="use-location-button">Use my location</button>
+            <button type="submit">Use typed area</button>
+          </div>
+          <p class="status-message" id="status-message" role="status"></p>
+        </form>
+      </section>
+
+      <section class="map-cards" aria-label="Specific Google Maps searches">
+        <article class="map-card">
+          <div class="map-copy">
+            <span class="card-icon">MD</span>
+            <div>
+              <p class="eyebrow">Doctors only</p>
+              <h2>Medical Marijuana Doctors</h2>
+              <p>
+                Focused search for doctors, certification clinics, and medical
+                marijuana evaluation offices near the chosen area.
+              </p>
+            </div>
+          </div>
+          <iframe
+            class="map-frame"
+            id="doctor-map"
+            title="Medical marijuana doctors map"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=medical%20marijuana%20doctor%20near%20Detroit%2C%20MI&output=embed"
+          ></iframe>
+          <div class="place-info">
+            <h3>Place info shown in Google Maps</h3>
+            <ul>
+              <li>Clinic or doctor name</li>
+              <li>Street address and directions</li>
+              <li>Website, phone, hours, and reviews when available</li>
+            </ul>
+          </div>
+          <button type="button" class="maps-button" data-search="medical marijuana doctor">
+            Open doctor results
+          </button>
+        </article>
+
+        <article class="map-card">
+          <div class="map-copy">
+            <span class="card-icon">RX</span>
+            <div>
+              <p class="eyebrow">Dispensaries only</p>
+              <h2>Dispensaries</h2>
+              <p>
+                Focused search for dispensaries near the chosen area, with
+                menus, hours, websites, directions, and reviews when listed.
+              </p>
+            </div>
+          </div>
+          <iframe
+            class="map-frame"
+            id="dispensary-map"
+            title="Marijuana dispensaries map"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=marijuana%20dispensary%20near%20Detroit%2C%20MI&output=embed"
+          ></iframe>
+          <div class="place-info">
+            <h3>Place info shown in Google Maps</h3>
+            <ul>
+              <li>Dispensary name</li>
+              <li>Street address and directions</li>
+              <li>Website, menu links, hours, and reviews when available</li>
+            </ul>
+          </div>
+          <button type="button" class="maps-button" data-search="marijuana dispensary">
+            Open dispensary results
+          </button>
+        </article>
+      </section>
+
+      <section class="contact-panel">
+        <div>
+          <h2>Email Confirmation</h2>
+          <p>For questions or confirmation, open Gmail for <a href="https://mail.google.com/mail/?view=cm&fs=1&to=danielladkins07%40gmail.com&su=The%20Real%20Immersion%20Confirmation" target="_blank" rel="noreferrer">danielladkins07@gmail.com</a>.</p>
+        </div>
+        <a class="email-button" href="https://mail.google.com/mail/?view=cm&fs=1&to=danielladkins07%40gmail.com&su=The%20Real%20Immersion%20Confirmation" target="_blank" rel="noreferrer">Open Gmail</a>
+      </section>
+
+      <section class="notice">
+        <h2>Important Notice</h2>
+        <p>
+          Google Maps results are not verified by this website. Contact doctors,
+          clinics, and dispensaries directly to confirm licensing and legal rules.
+        </p>
+      </section>
+    </main>
+    <script src="security-utils.js"></script>
+    <script src="care-map.js"></script>
+  </body>
+</html>

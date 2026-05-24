@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; frame-src https://www.google.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>The Real Immersion | Patient Pass</title>
+    <link rel="canonical" href="https://therealimmersion.com/patient-pass.html">
+    <link rel="stylesheet" href="patient-pass.css">
+    <link rel="stylesheet" href="glow-theme.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div class="status-orbit" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <header class="topbar">
+      <a class="brand" href="immersion-hub.html">The Real Immersion</a>
+      <nav aria-label="Page links">
+        <a href="immersion-hub.html">Immersion Hub</a>
+        <a href="experience-routes.html">Use Routes</a>
+        <a href="plant-atlas.html">Plant Atlas</a>
+        <a href="aroma-library.html">Aroma Library</a>
+        <a aria-current="page" href="patient-pass.html">Patient Pass</a>
+        <a href="federal-shift.html">Federal Shift</a>
+        <a href="cannabis-chronicle.html">Culture Clash</a>
+        <a href="security-center.html">Security</a>
+        <a href="care-map.html">Care Map</a>
+      </nav>
+      <div class="account">
+        <span id="account-email"></span>
+        <button type="button" id="logout-button">Log out</button>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero card-hero">
+        <p class="eyebrow">Patient access</p>
+        <h1>Medical Marijuana Card Process, Cost, and Rescheduling</h1>
+        <p>
+          A medical cannabis card usually starts with state eligibility, a
+          clinician certification, an application, and a fee. Federal rules are
+          also shifting, so this page separates the patient process from the
+          bigger rescheduling picture.
+        </p>
+      </section>
+
+      <section class="summary-grid" aria-label="Medical card summary">
+        <article>
+          <span class="pill">01</span>
+          <h2>State Rules First</h2>
+          <p>
+            Your state decides qualifying conditions, age rules, caregiver
+            access, purchase limits, renewal timing, and which documents count.
+          </p>
+        </article>
+        <article>
+          <span class="pill">02</span>
+          <h2>Clinician Certification</h2>
+          <p>
+            Most programs require a state-authorized doctor, nurse practitioner,
+            physician assistant, or other approved clinician to certify that you
+            qualify.
+          </p>
+        </article>
+        <article>
+          <span class="pill">03</span>
+          <h2>Costs Vary</h2>
+          <p>
+            The total can include a visit, state application fee, renewal fee,
+            replacement card fee, caregiver fee, and the cost of products.
+          </p>
+        </article>
+        <article>
+          <span class="pill">04</span>
+          <h2>Federal Status</h2>
+          <p>
+            In 2026, federal action moved FDA-approved marijuana products and
+            state-licensed medical marijuana products to Schedule III, while a
+            broader marijuana rescheduling process continues.
+          </p>
+        </article>
+      </section>
+
+      <section class="process-panel" aria-labelledby="process-title">
+        <div class="panel-heading">
+          <p class="eyebrow">Step by step</p>
+          <div>
+            <h2 id="process-title">How the MMJ card process usually works</h2>
+            <p>
+              Exact rules change by state, but the path below is the clean
+              version most patients should expect before they visit a
+              dispensary.
+            </p>
+          </div>
+        </div>
+        <div class="timeline" id="timeline"></div>
+      </section>
+
+      <section class="cost-lab" aria-labelledby="cost-title">
+        <div>
+          <p class="eyebrow">Cost builder</p>
+          <h2 id="cost-title">Estimate the first-year cost</h2>
+          <p>
+            Use this as a planning tool, not an official price quote. Enter the
+            numbers your state registry or clinic gives you.
+          </p>
+          <div class="cost-total">
+            <span>Estimated first year</span>
+            <strong id="total-cost">$0</strong>
+            <small id="monthly-cost">$0 per month equivalent</small>
+          </div>
+        </div>
+
+        <form class="cost-form" id="cost-form">
+          <label>
+            Doctor or clinic evaluation
+            <input type="number" min="0" max="1000" step="1" value="120" data-cost="evaluation">
+          </label>
+          <label>
+            State application or card fee
+            <input type="number" min="0" max="1000" step="1" value="50" data-cost="state">
+          </label>
+          <label>
+            Records, renewal, or follow-up
+            <input type="number" min="0" max="1000" step="1" value="75" data-cost="renewal">
+          </label>
+          <label>
+            Caregiver, replacement, or extras
+            <input type="number" min="0" max="1000" step="1" value="0" data-cost="extras">
+          </label>
+          <div class="bar-list" id="bar-list" aria-label="Cost visual breakdown"></div>
+        </form>
+      </section>
+
+      <section class="detail-grid" aria-label="Cost details">
+        <article>
+          <h2>What You May Pay For</h2>
+          <ul>
+            <li>Initial medical evaluation or telehealth visit.</li>
+            <li>State registry application or physical card fee.</li>
+            <li>Annual or multi-year renewal, depending on state rules.</li>
+            <li>Caregiver registration, replacement card, or document fees.</li>
+            <li>Dispensary products, taxes, delivery fees, and accessories.</li>
+          </ul>
+        </article>
+        <article>
+          <h2>What To Bring</h2>
+          <ul>
+            <li>Government ID and proof of state residency if required.</li>
+            <li>Medical records connected to the qualifying condition.</li>
+            <li>Current medication list and allergy information.</li>
+            <li>Payment method for the appointment and state portal.</li>
+            <li>Caregiver information if someone will help purchase or transport.</li>
+          </ul>
+        </article>
+        <article>
+          <h2>Approval Notes</h2>
+          <ul>
+            <li>Some states issue a digital card before a physical card arrives.</li>
+            <li>Clinic approval and state approval are not always the same step.</li>
+            <li>Dispensaries usually check the card, ID, and active registry status.</li>
+            <li>Cards expire, so renewal timing matters.</li>
+            <li>Crossing state lines with cannabis can create legal risk.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="reschedule-panel" aria-labelledby="reschedule-title">
+        <div>
+          <p class="eyebrow">Federal update</p>
+          <h2 id="reschedule-title">FDA, DEA, and rescheduling explained simply</h2>
+          <p>
+            The FDA reviews drugs for safety, effectiveness, quality, labeling,
+            and research standards. DEA controls scheduling under the Controlled
+            Substances Act. Rescheduling changes federal controls, but it does
+            not automatically make every cannabis product legal everywhere.
+          </p>
+        </div>
+        <div class="reschedule-cards">
+          <article>
+            <span>Current status</span>
+            <h3>Limited Schedule III move</h3>
+            <p>
+              DEA says DOJ published a final rule placing FDA-approved medical
+              products containing marijuana and medical marijuana products
+              regulated by state medical marijuana licenses in Schedule III.
+            </p>
+          </article>
+          <article>
+            <span>Still in process</span>
+            <h3>Broader rescheduling</h3>
+            <p>
+              DEA also lists a separate notice of hearing for broader marijuana
+              rescheduling. That means the larger federal status question is not
+              the same as a patient card application.
+            </p>
+          </article>
+          <article>
+            <span>FDA caution</span>
+            <h3>Approval is product-specific</h3>
+            <p>
+              FDA has approved certain cannabis-derived or cannabis-related
+              prescription drugs, but it has not approved cannabis itself as a
+              treatment for every disease or condition.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="source-panel" aria-labelledby="source-title">
+        <div>
+          <h2 id="source-title">Official Sources</h2>
+          <p>
+            Status checked May 24, 2026. Always confirm your own state registry,
+            because fees and patient rules are local.
+          </p>
+        </div>
+        <div class="source-links">
+          <a href="https://www.dea.gov/marijuana-rescheduling-regulatory-actions" target="_blank" rel="noreferrer">DEA rescheduling actions</a>
+          <a href="https://www.dea.gov/drug-information/drug-scheduling" target="_blank" rel="noreferrer">DEA drug scheduling</a>
+          <a href="https://www.fda.gov/news-events/public-health-focus/fda-and-cannabis-research-and-drug-approval-process" target="_blank" rel="noreferrer">FDA cannabis research and approvals</a>
+          <a href="care-map.html">Open care map</a>
+        </div>
+      </section>
+
+      <section class="notice">
+        <h2>Educational Notice</h2>
+        <p>
+          This page is educational only. It is not medical advice, legal advice,
+          diagnosis, or a treatment plan. For questions about your health,
+          medications, eligibility, or state law, contact qualified professionals
+          and official state resources.
+        </p>
+      </section>
+    </main>
+
+    <script src="security-utils.js"></script>
+    <script src="patient-pass.js"></script>
+  </body>
+</html>

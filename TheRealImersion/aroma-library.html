@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; frame-src https://www.google.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>The Real Immersion | Aroma Library</title>
+    <link rel="canonical" href="https://therealimmersion.com/aroma-library.html">
+    <link rel="stylesheet" href="aroma-library.css">
+    <link rel="stylesheet" href="glow-theme.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="topbar">
+      <a class="brand" href="immersion-hub.html">The Real Immersion</a>
+      <nav aria-label="Page links">
+        <a href="immersion-hub.html">Immersion Hub</a>
+        <a href="experience-routes.html">Use Routes</a>
+        <a href="plant-atlas.html">Plant Atlas</a>
+        <a aria-current="page" href="aroma-library.html">Aroma Library</a>
+        <a href="patient-pass.html">Patient Pass</a>
+        <a href="federal-shift.html">Federal Shift</a>
+        <a href="cannabis-chronicle.html">Culture Clash</a>
+        <a href="security-center.html">Security</a>
+        <a href="care-map.html">Care Map</a>
+      </nav>
+      <div class="account">
+        <span id="account-email"></span>
+        <button type="button" id="logout-button">Log out</button>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero">
+        <p class="eyebrow">Aroma chemistry</p>
+        <h1>Terpene Card Library</h1>
+        <p>
+          Explore the scent molecules that give cannabis its citrus, pine,
+          floral, peppery, earthy, and herbal character.
+        </p>
+      </section>
+
+      <section class="controls" aria-label="Terpene filters">
+        <label for="terpene-search">Search terpenes</label>
+        <input id="terpene-search" type="search" placeholder="Search name, aroma, profile, or strain">
+        <div class="filter-row">
+          <button class="filter-button active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="bright">Bright</button>
+          <button class="filter-button" type="button" data-filter="calm">Calm</button>
+          <button class="filter-button" type="button" data-filter="herbal">Herbal</button>
+          <button class="filter-button" type="button" data-filter="spice">Spice</button>
+        </div>
+      </section>
+
+      <section class="card-grid" id="terpene-grid" aria-live="polite"></section>
+      <p class="empty-state" id="empty-state" hidden>No terpene cards match that search.</p>
+
+      <section class="notice">
+        <h2>Educational Notice</h2>
+        <p>
+          Terpene profiles vary by plant, harvest, curing, storage, and lab
+          testing. These cards are educational and are not medical advice.
+        </p>
+      </section>
+    </main>
+    <script src="security-utils.js"></script>
+    <script src="aroma-library.js"></script>
+  </body>
+</html>

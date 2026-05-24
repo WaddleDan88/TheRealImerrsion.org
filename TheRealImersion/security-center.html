@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; frame-src https://www.google.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>The Real Immersion | Security Center</title>
+    <link rel="canonical" href="https://therealimmersion.com/security-center.html">
+    <link rel="stylesheet" href="security-center.css">
+    <link rel="stylesheet" href="glow-theme.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div class="shield-field" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <header class="topbar">
+      <a class="brand" href="immersion-hub.html">The Real Immersion</a>
+      <nav aria-label="Page links">
+        <a href="immersion-hub.html">Immersion Hub</a>
+        <a href="experience-routes.html">Use Routes</a>
+        <a href="plant-atlas.html">Plant Atlas</a>
+        <a href="aroma-library.html">Aroma Library</a>
+        <a href="patient-pass.html">Patient Pass</a>
+        <a href="federal-shift.html">Federal Shift</a>
+        <a href="cannabis-chronicle.html">Culture Clash</a>
+        <a aria-current="page" href="security-center.html">Security</a>
+        <a href="care-map.html">Care Map</a>
+      </nav>
+      <div class="account">
+        <span id="account-email"></span>
+        <button type="button" id="logout-button">Log out</button>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero">
+        <p class="eyebrow">Public-domain security</p>
+        <h1>Security Center</h1>
+        <p>
+          This site is public, so the source code is visible by design. The
+          smart security layer is HTTPS encryption, no secret keys in front-end
+          JavaScript, careful browser storage, and plain-language limits about
+          what this demo sign-in can and cannot protect.
+        </p>
+      </section>
+
+      <section class="security-score" aria-labelledby="security-score-title">
+        <div>
+          <p class="eyebrow">Live browser check</p>
+          <h2 id="security-score-title">Current Security Level</h2>
+          <p>
+            The score below checks your browser context, the sign-in storage
+            mode, and whether the page is using the expected public-site
+            safeguards.
+          </p>
+        </div>
+        <div class="score-dial">
+          <span id="score-number">0%</span>
+          <strong id="score-label">Checking</strong>
+          <small id="score-note">Reading browser security signals</small>
+        </div>
+      </section>
+
+      <section class="check-grid" id="check-grid" aria-live="polite"></section>
+
+      <section class="public-panel">
+        <div>
+          <p class="eyebrow">Why this matters</p>
+          <h2>Public websites cannot hide front-end secrets</h2>
+        </div>
+        <div>
+          <p>
+            Anyone can open DevTools and read public HTML, CSS, and JavaScript.
+            That is normal for the web. Because of that, real passwords,
+            private API keys, patient records, payment data, and medical
+            documents should never be stored directly in this front-end project.
+          </p>
+          <p>
+            The email gate is an educational access screen, not a real account
+            system. For real authentication, the site would need a backend,
+            encrypted database storage, server-side sessions, rate limiting,
+            passwordless email links or OAuth, and proper security headers from
+            the host.
+          </p>
+        </div>
+      </section>
+
+      <section class="layer-grid" aria-label="Security layers">
+        <article>
+          <span>Layer 01</span>
+          <h2>HTTPS Encryption</h2>
+          <p>
+            On the live domain, HTTPS encrypts traffic between the visitor and
+            the host. This protects page loads and form input while it travels
+            across the network.
+          </p>
+        </article>
+        <article>
+          <span>Layer 02</span>
+          <h2>Masked Local Sign-In</h2>
+          <p>
+            The site now stores a masked email label for display and uses Web
+            Crypto to create a one-way SHA-256 hash when the browser supports
+            it.
+          </p>
+        </article>
+        <article>
+          <span>Layer 03</span>
+          <h2>Content Policy</h2>
+          <p>
+            Pages include a Content Security Policy that keeps scripts local,
+            blocks plugin objects, limits frames to Google Maps, and restricts
+            where page resources can load from.
+          </p>
+        </article>
+        <article>
+          <span>Layer 04</span>
+          <h2>No Private Records</h2>
+          <p>
+            The site avoids collecting medical records, diagnosis details,
+            card numbers, payments, or passwords. That is the right boundary
+            for a public educational site.
+          </p>
+        </article>
+      </section>
+
+      <section class="notice">
+        <h2>Security Notice</h2>
+        <p>
+          This page explains browser-level safeguards. It is not a guarantee
+          against all attacks and it is not a substitute for professional
+          security review before collecting sensitive user data.
+        </p>
+      </section>
+    </main>
+
+    <script src="security-utils.js"></script>
+    <script src="security-center.js"></script>
+  </body>
+</html>

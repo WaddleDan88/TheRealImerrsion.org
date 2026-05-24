@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; frame-src https://www.google.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>The Real Immersion | Plant Atlas</title>
+    <link rel="canonical" href="https://therealimmersion.com/plant-atlas.html">
+    <link rel="stylesheet" href="plant-atlas.css">
+    <link rel="stylesheet" href="glow-theme.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="topbar">
+      <a class="brand" href="immersion-hub.html">The Real Immersion</a>
+      <nav aria-label="Page links">
+        <a href="immersion-hub.html">Immersion Hub</a>
+        <a href="experience-routes.html">Use Routes</a>
+        <a aria-current="page" href="plant-atlas.html">Plant Atlas</a>
+        <a href="aroma-library.html">Aroma Library</a>
+        <a href="patient-pass.html">Patient Pass</a>
+        <a href="federal-shift.html">Federal Shift</a>
+        <a href="cannabis-chronicle.html">Culture Clash</a>
+        <a href="security-center.html">Security</a>
+        <a href="care-map.html">Care Map</a>
+      </nav>
+      <div class="account">
+        <span id="account-email"></span>
+        <button type="button" id="logout-button">Log out</button>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero">
+        <p class="eyebrow">Plant anatomy</p>
+        <h1>The Actual Parts of the Cannabis Plant</h1>
+        <p>
+          Cannabis is more than the finished flower. The plant has roots, stems,
+          nodes, leaves, flowers, pistils, calyxes, trichomes, and seeds, each
+          playing a different role in growth, identification, and final product
+          quality.
+        </p>
+      </section>
+
+      <section class="diagram-panel">
+        <div class="plant-visual">
+          <img
+            id="plant-photo"
+            class="plant-photo"
+            src="assets/plant-bud.jpg"
+            alt="Close-up cannabis flower with frosty trichomes, pistils, and surrounding leaves"
+          >
+          <div class="photo-fallback" id="photo-fallback" hidden>
+            <p class="eyebrow">Add your image</p>
+            <h2>Use the cannabis bud photo</h2>
+            <p>
+              Select the image from your computer to preview it here. For a
+              permanent site image, place it at
+              <strong>assets/plant-bud.jpg</strong>.
+            </p>
+            <label class="upload-button" for="plant-image-input">Choose image</label>
+            <input id="plant-image-input" type="file" accept="image/*">
+          </div>
+        </div>
+        <div>
+          <p class="eyebrow">Clean overview</p>
+          <h2>How the structure works together</h2>
+          <p>
+            Roots anchor the plant and absorb water. Stems move water and
+            nutrients upward. Nodes create branching points. Leaves power growth
+            through photosynthesis. Flowers hold many of the resin-rich
+            structures people associate with cannabis aroma and potency.
+          </p>
+        </div>
+      </section>
+
+      <section class="part-grid" id="part-grid" aria-live="polite"></section>
+
+      <section class="focus-panel">
+        <div>
+          <p class="eyebrow">Flower detail</p>
+          <h2>What people usually mean by “bud”</h2>
+        </div>
+        <p>
+          A cannabis bud is a cluster of flower structures. It may include
+          bracts, calyx-like structures, pistils, sugar leaves, and trichomes.
+          The visible crystals are trichomes, which can contain cannabinoids and
+          aromatic compounds. Color, density, aroma, moisture, and lab testing
+          all tell more of the story than appearance alone.
+        </p>
+      </section>
+
+      <section class="notice">
+        <h2>Educational Notice</h2>
+        <p>
+          This page explains plant anatomy for learning only. It is not growing
+          advice, legal advice, or medical advice. Laws vary by location.
+        </p>
+      </section>
+    </main>
+
+    <script src="security-utils.js"></script>
+    <script src="plant-atlas.js"></script>
+  </body>
+</html>
